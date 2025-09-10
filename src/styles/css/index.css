@@ -1,0 +1,219 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+  background-color: white;
+}
+body nav {
+  padding: 5px 25px 5px 25px;
+  background-color: rgba(0, 26, 255, 0.168627451);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body nav .right ul {
+  background-color: rgb(234, 221, 221);
+  padding: 5px;
+  margin-top: 5px;
+  position: absolute;
+  right: 0;
+  display: none;
+  flex-direction: column;
+  font-size: 10px;
+  width: 125px;
+  gap: 12px;
+}
+body nav .right ul li {
+  padding: 8px;
+  border: 0.5px solid black;
+  list-style: none;
+}
+body nav .right img:focus + ul {
+  display: flex;
+}
+body nav .left {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+body main .hero {
+  background-image: url("../../../src/assets/images/hero-bg.jpg");
+  background-repeat: no-repeat; /* Prevent the image from repeating */
+  background-size: cover;
+  height: 200px; /* Set a height for the div to be visible */
+  width: 100%;
+  display: flex;
+}
+body main .hero .heading {
+  padding-left: 20px;
+  padding-top: 56px;
+  font-family: Work Sans;
+  font-weight: 400;
+  font-size: 15px;
+  width: 55%;
+}
+body main .reputation {
+  padding-top: 20px;
+  margin: 2px 18px 2px 18px;
+}
+body main .reputation h2 {
+  font-size: 25px;
+  text-align: center;
+}
+body main .reputation .cards {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+body main .reputation .cards .card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1.4px solid #e0e3eb;
+  border-radius: 2px;
+}
+body main .reputation .cards .card h3 {
+  font-size: 15px;
+}
+body main .reputation .cards .card p {
+  font-size: 12px;
+}
+body main .hero2 {
+  margin: 28px 18px 28px 18px;
+  background-image: url("../../../src/assets/images/man.jpg");
+  background-repeat: no-repeat; /* Prevent the image from repeating */
+  background-size: cover;
+  height: 200px;
+  border-radius: 2px;
+}
+body main .about-container {
+  border-radius: 2px;
+  margin: 18px 18px 28px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #2947a9;
+  padding: 15px;
+  color: white;
+}
+body main .about-container p {
+  font-size: 12px;
+}
+body main .about-container button {
+  width: fit-content;
+  font-size: 12px;
+  padding: 4px 6px 4px 6px;
+}
+body main .services {
+  background-color: #f6f8f7;
+  padding: 18px 18px 28px 18px;
+}
+body main .services h2 {
+  font-size: 25px;
+  text-align: center;
+}
+body main .services .cards {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+body main .services .cards .underline {
+  background-color: #e0e3eb;
+  height: 2px;
+  width: 15%;
+  border-radius: 5px;
+}
+body main .services .cards .card {
+  border-radius: 2px;
+  color: #2947a9;
+  padding: 15px 0px 15px 0px;
+  height: 200px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+body main .services .cards .card2,
+body main .services .cards .card4,
+body main .services .cards .card6 {
+  background-color: #2947a9;
+  color: white;
+}
+body main .experiences .experience-image {
+  margin: 28px 18px 28px 18px;
+  background-image: url("../../../src/assets/images/experience.png");
+  background-repeat: no-repeat; /* Prevent the image from repeating */
+  background-size: contain;
+  background-position: center;
+  height: 200px;
+  border-radius: 2px;
+}
+body main .experiences .experience-container {
+  padding: 18px;
+  color: #2947a9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+body main .experiences .experience-container h2 {
+  font-size: 30px;
+  text-align: center;
+}
+body main .experiences .experience-container p {
+  color: black;
+}
+body main .experiences .experience-container button {
+  padding: 8px 15px 8px 15px;
+  width: fit-content;
+  color: white;
+  background-color: #2947a9;
+  outline: none;
+  border: none;
+  border-radius: 2px;
+}
+body main .consultation {
+  background-image: url("../../../src/assets/images/hero-bg2.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  opacity: 0.5;
+  z-index: -1;
+  padding: 28px 18px 28px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+body main .consultation .consultation-container-left {
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+body main .consultation .consultation-container-left p {
+  font-size: 25px;
+  text-align: center;
+}
+body main .consultation button {
+  padding: 8px 15px 8px 15px;
+  width: fit-content;
+  color: white;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 2px;
+}
+
+/*# sourceMappingURL=index.css.map */
