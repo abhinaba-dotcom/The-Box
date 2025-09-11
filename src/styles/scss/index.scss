@@ -1,15 +1,22 @@
+$primary-color: #001aff2b;
+$base-font: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+  "Lucida Sans", Arial, sans-serif;
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 * {
   box-sizing: border-box;
   padding: 0;
   margin: 0;
 }
 body {
-  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
-    "Lucida Sans", Arial, sans-serif;
+  font-family: $base-font;
   background-color: white;
   nav {
     padding: 5px 25px 5px 25px;
-    background-color: #001aff2b;
+    background-color: $primary-color;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -36,10 +43,8 @@ body {
       }
     }
     .left {
-      display: flex;
+      @include flex-center();
       gap: 10px;
-      align-items: center;
-      justify-content: center;
     }
   }
 
@@ -51,42 +56,47 @@ body {
         background-image: url("../../../src/assets/images/hero-bg.jpg");
         background-repeat: no-repeat; /* Prevent the image from repeating */
         background-size: cover;
-        height: 200px; /* Set a height for the div to be visible */
+        height: fit-content; /* Set a height for the div to be visible */
         width: 100%;
         display: flex;
+        flex-direction: column;
+        gap: 25px;
+
         .heading {
           padding-left: 20px;
           padding-top: 56px;
           font-family: Work Sans;
           font-weight: 400;
           font-size: 15px;
-          width: 55%;
+          width: 100%;
         }
-      }
-
-      .hero-container {
-        background-color: #3559c7;
-        color: white;
-        display: flex;
-        flex-direction: column;
-
-        h5,
-        h4 {
-          text-align: center;
-          padding: 6px 12px 6px 12px;
-        }
-        .hero-container-buttonbox {
+        .hero-container {
+          background-color: #3559c7;
+          color: white;
           display: flex;
-          flex-direction: row;
-          justify-content: space-between;
-          gap: 4px;
-          button {
-            background-color: #292e3d;
-            color: white;
-            outline: none;
-            border: none;
-            padding: 10px 18px 10px 18px;
-            width: 50%;
+          flex-direction: column;
+          height: fit-content;
+          align-self: flex-end;
+          width: fit-content;
+          width: 100%;
+          h5,
+          h4 {
+            text-align: center;
+            padding: 6px 12px 6px 12px;
+          }
+          .hero-container-buttonbox {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: 4px;
+            button {
+              background-color: #292e3d;
+              color: white;
+              outline: none;
+              border: none;
+              padding: 10px 18px 10px 18px;
+              width: 50%;
+            }
           }
         }
       }
@@ -177,10 +187,8 @@ body {
           padding: 15px 0px 15px 0px;
           height: 200px;
           background-color: white;
-          display: flex;
+          @include flex-center();
           flex-direction: column;
-          justify-content: center;
-          align-items: center;
           gap: 12px;
         }
         .card2,
@@ -491,8 +499,8 @@ body {
 @media (min-width: 555px) {
   body {
     main {
-      .hero-parent-container{
-        .hero-container{
+      .hero-parent-container {
+        .hero-container {
           align-self: flex-end;
         }
       }
@@ -506,6 +514,9 @@ body {
             align-items: center;
             width: 380px;
             height: 200px;
+            p {
+              text-align: center;
+            }
           }
         }
       }
@@ -518,7 +529,7 @@ body {
 
     nav {
       padding: 5px 25px 5px 25px;
-      background-color: #001aff2b;
+      background-color: $primary-color;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -562,9 +573,14 @@ body {
           }
         }
       }
-      .hero {
-        .heading {
-          font-size: 25px;
+      .hero-parent-container {
+        .hero {
+          .heading {
+            font-size: 25px;
+          }
+          .hero-container {
+            width: fit-content;
+          }
         }
       }
       .services {

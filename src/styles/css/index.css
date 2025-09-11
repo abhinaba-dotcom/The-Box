@@ -37,9 +37,9 @@ body nav .right img:focus + ul {
 }
 body nav .left {
   display: flex;
-  gap: 10px;
-  align-items: center;
   justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
 body main .hero-parent-container {
   display: flex;
@@ -49,9 +49,11 @@ body main .hero-parent-container .hero {
   background-image: url("../../../src/assets/images/hero-bg.jpg");
   background-repeat: no-repeat; /* Prevent the image from repeating */
   background-size: cover;
-  height: 200px; /* Set a height for the div to be visible */
+  height: fit-content; /* Set a height for the div to be visible */
   width: 100%;
   display: flex;
+  flex-direction: column;
+  gap: 25px;
 }
 body main .hero-parent-container .hero .heading {
   padding-left: 20px;
@@ -59,26 +61,30 @@ body main .hero-parent-container .hero .heading {
   font-family: Work Sans;
   font-weight: 400;
   font-size: 15px;
-  width: 55%;
+  width: 100%;
 }
-body main .hero-parent-container .hero-container {
+body main .hero-parent-container .hero .hero-container {
   background-color: #3559c7;
   color: white;
   display: flex;
   flex-direction: column;
+  height: fit-content;
+  align-self: flex-end;
+  width: fit-content;
+  width: 100%;
 }
-body main .hero-parent-container .hero-container h5,
-body main .hero-parent-container .hero-container h4 {
+body main .hero-parent-container .hero .hero-container h5,
+body main .hero-parent-container .hero .hero-container h4 {
   text-align: center;
   padding: 6px 12px 6px 12px;
 }
-body main .hero-parent-container .hero-container .hero-container-buttonbox {
+body main .hero-parent-container .hero .hero-container .hero-container-buttonbox {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   gap: 4px;
 }
-body main .hero-parent-container .hero-container .hero-container-buttonbox button {
+body main .hero-parent-container .hero .hero-container .hero-container-buttonbox button {
   background-color: #292e3d;
   color: white;
   outline: none;
@@ -173,9 +179,9 @@ body main .services .cards .card {
   height: 200px;
   background-color: white;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
+  flex-direction: column;
   gap: 12px;
 }
 body main .services .cards .card2,
@@ -484,6 +490,9 @@ body footer .footer-container .footer-end p {
     width: 380px;
     height: 200px;
   }
+  body main .reputation .cards .card p {
+    text-align: center;
+  }
   body main .hero .heading {
     font-size: 25px;
   }
@@ -524,8 +533,11 @@ body footer .footer-container .footer-end p {
     width: 380px;
     height: 200px;
   }
-  body main .hero .heading {
+  body main .hero-parent-container .hero .heading {
     font-size: 25px;
+  }
+  body main .hero-parent-container .hero .hero-container {
+    width: fit-content;
   }
   body main .services .cards {
     grid-template-columns: 1fr 1fr 1fr;
