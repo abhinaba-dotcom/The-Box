@@ -69,6 +69,7 @@ body main .reputation .cards {
   margin-top: 20px;
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 8px;
 }
 body main .reputation .cards .card {
@@ -78,6 +79,8 @@ body main .reputation .cards .card {
   padding: 12px;
   border: 1.4px solid #e0e3eb;
   border-radius: 2px;
+  height: fit-content;
+  width: 250px;
 }
 body main .reputation .cards .card h3 {
   font-size: 15px;
@@ -85,7 +88,7 @@ body main .reputation .cards .card h3 {
 body main .reputation .cards .card p {
   font-size: 12px;
 }
-body main .hero2 {
+body main .about .hero2 {
   margin: 28px 18px 28px 18px;
   background-image: url("../../../src/assets/images/man.jpg");
   background-repeat: no-repeat; /* Prevent the image from repeating */
@@ -93,7 +96,7 @@ body main .hero2 {
   height: 200px;
   border-radius: 2px;
 }
-body main .about-container {
+body main .about .about-container {
   border-radius: 2px;
   margin: 18px 18px 28px 18px;
   display: flex;
@@ -102,11 +105,14 @@ body main .about-container {
   background-color: #2947a9;
   padding: 15px;
   color: white;
+  width: 250px;
+  margin: auto;
+  margin-bottom: 15px;
 }
-body main .about-container p {
+body main .about .about-container p {
   font-size: 12px;
 }
-body main .about-container button {
+body main .about .about-container button {
   width: fit-content;
   font-size: 12px;
   padding: 4px 6px 4px 6px;
@@ -121,8 +127,8 @@ body main .services h2 {
 }
 body main .services .cards {
   margin-top: 20px;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 16px;
 }
 body main .services .cards .underline {
@@ -172,6 +178,7 @@ body main .experiences .experience-container h2 {
 }
 body main .experiences .experience-container p {
   color: black;
+  text-align: center;
 }
 body main .experiences .experience-container button {
   padding: 8px 15px 8px 15px;
@@ -183,28 +190,24 @@ body main .experiences .experience-container button {
   border-radius: 2px;
 }
 body main .consultation {
-  background-image: url("../../../src/assets/images/hero-bg2.jpg");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  height: 200px;
-  opacity: 0.5;
-  z-index: -1;
+  background-color: rgb(64, 61, 61);
+  height: fit-content;
   padding: 28px 18px 28px 18px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
   gap: 8px;
+  color: white;
 }
 body main .consultation .consultation-container-left {
-  gap: 8px;
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  align-items: center;
+  gap: 25px;
 }
 body main .consultation .consultation-container-left p {
-  font-size: 25px;
+  margin-top: 8px;
+  font-size: 8px;
   text-align: center;
 }
 body main .consultation button {
@@ -214,6 +217,360 @@ body main .consultation button {
   background-color: transparent;
   border: 1px solid white;
   border-radius: 2px;
+}
+body main .projects {
+  margin-top: 15px;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+}
+body main .projects .projects-top {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  align-items: center;
+}
+body main .projects .projects-top h2 {
+  font-size: 30px;
+  text-align: center;
+}
+body main .projects .projects-top ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+body main .projects .projects-top ul li {
+  list-style: none;
+}
+body main .projects .projects-top ul .list-commercial,
+body main .projects .projects-top ul .list-residential,
+body main .projects .projects-top ul .list-other {
+  color: #c2c7d6;
+}
+body main .projects .projects-end {
+  display: flex;
+  flex-direction: column;
+}
+body main .projects .projects-end .cards {
+  padding: 4px 10px 4px 10px;
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+body main .projects .projects-end .cards .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+body main .projects .projects-end .cards .card .card-end {
+  color: white;
+  background-color: #2947a9;
+  padding: 4px 10px 4px 10px;
+}
+body main .projects .projects-end .cards .card .card-end p {
+  font-size: 15px;
+}
+body main .projects .projects-end .projects-end-buttonbox {
+  margin: 12px 10px 12px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+body main .projects .projects-end .projects-end-buttonbox button {
+  background-color: #292e3d;
+  color: white;
+  outline: none;
+  border: none;
+  padding: 12px 18px 12px 18px;
+  min-width: 180px;
+}
+body main .contact {
+  background-color: #f6f8f7;
+  padding: 25px 15px 25px 15px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+body main .contact .contact-top {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+body main .contact .contact-top p {
+  color: #292e3d;
+  text-align: center;
+  width: 300px;
+}
+body main .contact .contact-middle1,
+body main .contact .contact-middle2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  gap: 8px;
+  align-items: center;
+}
+body main .contact .contact-middle1 input,
+body main .contact .contact-middle2 input {
+  background-color: white;
+  padding: 10px 12px 10px 12px;
+  width: full;
+  outline: none;
+  border: none;
+  border-radius: 4px;
+  width: 300px;
+}
+body main .contact .contact-end {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 8px;
+}
+body main .contact .contact-end textarea {
+  background-color: white;
+  padding: 10px 12px 10px 12px;
+  width: full;
+  outline: none;
+  border: none;
+  border-radius: 4px;
+  width: 300px;
+}
+body main .contact .contact-end p {
+  font-size: 12px;
+}
+body main .contact button {
+  padding: 10px 18px 10px 18px;
+  width: full;
+  outline: none;
+  border: none;
+  border-radius: 4px;
+  background-color: #2947a9;
+  color: white;
+}
+body footer .footer-container {
+  background-color: white;
+  padding: 25px 0px 0px 0px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+body footer .footer-container .footer-container-left {
+  display: flex;
+  padding: 25px 20px 25px 20px;
+  flex-direction: column;
+  gap: 12px;
+}
+body footer .footer-container .footer-container-left p {
+  font-size: 12px;
+}
+body footer .footer-container .footer-container-right {
+  padding: 25px 20px 25px 20px;
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+}
+body footer .footer-container .footer-container-right .bottom {
+  display: flex;
+  gap: 12px;
+}
+body footer .footer-container .footer-container-right .top,
+body footer .footer-container .footer-container-right .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+body footer .footer-container .footer-container-right .top p,
+body footer .footer-container .footer-container-right .bottom p {
+  font-size: 12px;
+}
+body footer .footer-container .footer-container-right .top .newsletter-container,
+body footer .footer-container .footer-container-right .bottom .newsletter-container {
+  display: flex;
+  gap: 4px;
+}
+body footer .footer-container .footer-container-right .top .newsletter-container input,
+body footer .footer-container .footer-container-right .top .newsletter-container button,
+body footer .footer-container .footer-container-right .bottom .newsletter-container input,
+body footer .footer-container .footer-container-right .bottom .newsletter-container button {
+  padding: 10px 18px 10px 18px;
+  width: full;
+  outline: none;
+  border: none;
+  border-radius: 4px;
+}
+body footer .footer-container .footer-container-right .top .newsletter-container button,
+body footer .footer-container .footer-container-right .bottom .newsletter-container button {
+  background-color: #f9995d;
+  color: white;
+}
+body footer .footer-container .footer-container-right .top .newsletter-container input,
+body footer .footer-container .footer-container-right .bottom .newsletter-container input {
+  border: 1px solid #e0e3eb;
+}
+body footer .footer-container .footer-end {
+  background-color: #2947a9;
+  display: flex;
+  color: white;
+  padding: 8px 0px 8px 8px;
+  width: 100%;
+}
+body footer .footer-container .footer-end p {
+  font-size: 8px;
+}
+
+@media (min-width: 425px) {
+  body main .reputation .cards .card {
+    width: 380px;
+  }
+  body main .projects .projects-end .projects-end-buttonbox {
+    flex-direction: row;
+  }
+}
+@media (min-width: 555px) {
+  body main .reputation .cards {
+    flex-direction: row;
+  }
+  body main .reputation .cards .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 380px;
+    height: 200px;
+  }
+  body main .hero .heading {
+    font-size: 25px;
+  }
+  body nav {
+    padding: 5px 25px 5px 25px;
+    background-color: rgba(0, 26, 255, 0.168627451);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+  }
+  body nav .right ul {
+    background-color: transparent;
+    padding: 5px;
+    margin-top: 5px;
+    position: static;
+    display: flex;
+    flex-direction: row;
+    font-size: 10px;
+    width: fit-content;
+    gap: 12px;
+  }
+  body nav .right ul li {
+    padding: 8px;
+    list-style: none;
+    border: 0px;
+  }
+  body nav .right img {
+    display: none;
+  }
+}
+@media (min-width: 645px) {
+  body main .reputation .cards .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 380px;
+    height: 200px;
+  }
+  body main .hero .heading {
+    font-size: 25px;
+  }
+  body main .services .cards {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  body main .projects {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 8px 15px 8px 15px;
+    gap: 12px;
+  }
+  body main .projects .projects-end .cards {
+    padding: 4px 10px 4px 10px;
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  body main .projects .projects-end .cards .card {
+    width: 200px;
+    height: 200px;
+  }
+  body main .contact .contact-top p {
+    width: 350px;
+  }
+  body main .contact .contact-middle1,
+  body main .contact .contact-middle2 {
+    flex-direction: row;
+  }
+  body main .contact .contact-end textarea {
+    width: 610px;
+  }
+  body footer .footer-container {
+    justify-content: space-between;
+  }
+  body footer .footer-container .footer-container-top {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+  }
+}
+@media (min-width: 870px) {
+  body main .experiences {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 25px 0px 25px;
+  }
+  body main .experiences .experience-image {
+    height: 650px;
+    width: 650px;
+  }
+  body main .experiences .experience-container {
+    padding: 18px;
+    color: #2947a9;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 24px;
+  }
+  body main .experiences .experience-container p {
+    text-align: start;
+  }
+  body main .experiences .experience-container h2 {
+    text-align: start;
+  }
+  body main .hero .heading {
+    font-size: 30px;
+  }
+  body main .projects {
+    margin-top: 50px;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    padding: 8px 15px 8px 15px;
+    gap: 12px;
+  }
 }
 
 /*# sourceMappingURL=index.css.map */
