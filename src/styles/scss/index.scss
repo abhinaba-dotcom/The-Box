@@ -685,22 +685,22 @@ body {
           }
         }
       }
-      .reputation{
+      .reputation {
         margin-bottom: 85px;
       }
-      .about{
+      .about {
         height: 65vh;
         margin: 45px;
         width: 350px;
         position: relative;
         margin: auto;
-        .hero2{
+        .hero2 {
           position: absolute;
           left: -130px;
           height: 350px;
           width: 450px;
         }
-        .about-container{
+        .about-container {
           position: relative;
           width: 245px;
           right: -180px;
@@ -722,11 +722,6 @@ body {
 @media (min-width: 870px) {
   body {
     main {
-      .footer-container {
-        .footer-container-top {
-          justify-content: space-between;
-        }
-      }
       .experiences {
         display: flex;
         justify-content: center;
@@ -765,6 +760,59 @@ body {
         align-items: flex-start;
         padding: 8px 15px 8px 15px;
         gap: 12px;
+      }
+    }
+    footer {
+      .footer-container {
+        .footer-container-top {
+          justify-content: space-evenly;
+          flex-direction: row;
+          gap: 45px;
+          width: 100%;
+          padding: 25px;
+        }
+      }
+    }
+  }
+}
+@media (min-width: 1024px) {
+  body {
+    header {
+      nav {
+        padding: 15px;
+        .left {
+          img {
+            height: 45px;
+          }
+        }
+        .right {
+          ul {
+            li {
+              font-size: 15px;
+            }
+          }
+        }
+      }
+    }
+    main {
+      .hero-parent-container {
+        .hero {
+          .heading {
+            padding-left: 75px;
+          }
+        }
+      }
+      .reputation {
+        .cards {
+          .card {
+            h3 {
+              font-size: 20px;
+            }
+            p {
+              font-size: 12px;
+            }
+          }
+        }
       }
     }
   }

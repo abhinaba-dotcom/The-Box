@@ -654,9 +654,6 @@ body footer .footer-container .footer-end p {
   }
 }
 @media (min-width: 870px) {
-  body main .footer-container .footer-container-top {
-    justify-content: space-between;
-  }
   body main .experiences {
     display: flex;
     justify-content: center;
@@ -693,6 +690,33 @@ body footer .footer-container .footer-end p {
     align-items: flex-start;
     padding: 8px 15px 8px 15px;
     gap: 12px;
+  }
+  body footer .footer-container .footer-container-top {
+    justify-content: space-evenly;
+    flex-direction: row;
+    gap: 45px;
+    width: 100%;
+    padding: 25px;
+  }
+}
+@media (min-width: 1024px) {
+  body header nav {
+    padding: 15px;
+  }
+  body header nav .left img {
+    height: 45px;
+  }
+  body header nav .right ul li {
+    font-size: 15px;
+  }
+  body main .hero-parent-container .hero .heading {
+    padding-left: 75px;
+  }
+  body main .reputation .cards .card h3 {
+    font-size: 20px;
+  }
+  body main .reputation .cards .card p {
+    font-size: 12px;
   }
 }
 
