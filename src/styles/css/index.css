@@ -105,6 +105,7 @@ body main .reputation .cards {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 8px;
 }
 body main .reputation .cards .card {
@@ -123,24 +124,27 @@ body main .reputation .cards .card h3 {
 body main .reputation .cards .card p {
   font-size: 12px;
 }
+body main .about {
+  margin-top: 45px;
+}
 body main .about .hero2 {
-  margin: 28px 18px 28px 18px;
   background-image: url("../../../src/assets/images/man.jpg");
   background-repeat: no-repeat; /* Prevent the image from repeating */
   background-size: cover;
-  height: 200px;
+  height: 180px;
   border-radius: 2px;
+  width: 245px;
+  margin: auto;
 }
 body main .about .about-container {
   border-radius: 2px;
-  margin: 18px 18px 28px 18px;
+  margin: 10px 18px 28px 18px;
   display: flex;
   flex-direction: column;
   gap: 12px;
   background-color: #2947a9;
   padding: 15px;
   color: white;
-  width: 250px;
   margin: auto;
   margin-bottom: 15px;
 }
@@ -190,14 +194,61 @@ body main .services .cards .card6 {
   background-color: #2947a9;
   color: white;
 }
-body main .experiences .experience-image {
-  margin: 28px 18px 28px 18px;
-  background-image: url("../../../src/assets/images/experience.png");
-  background-repeat: no-repeat; /* Prevent the image from repeating */
-  background-size: contain;
-  background-position: center;
-  height: 200px;
-  border-radius: 2px;
+body main .experiences .experience-container-left {
+  padding: 45px 0px;
+}
+body main .experiences .experience-container-left .experience-cards {
+  position: relative;
+  height: 50vh;
+  width: 320px;
+  padding-top: 50px;
+  margin: auto;
+}
+body main .experiences .experience-container-left .experience-cards .experience-card {
+  position: absolute;
+  box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5);
+  width: fit-content;
+  padding: 0px 15px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  height: 80px;
+}
+body main .experiences .experience-container-left .experience-cards .experience-card img {
+  position: relative;
+  left: -25px;
+  top: -5px;
+}
+body main .experiences .experience-container-left .experience-cards .experience-card .card-p1 {
+  font-size: 25px;
+}
+body main .experiences .experience-container-left .experience-cards .experience-card .card-p2 {
+  color: #667299;
+  margin-bottom: 45px;
+}
+body main .experiences .experience-container-left .experience-cards .experience-card1 {
+  left: 40%;
+  z-index: 1;
+}
+body main .experiences .experience-container-left .experience-cards .experience-card1 img {
+  left: 92%;
+}
+body main .experiences .experience-container-left .experience-cards .experience-card2 {
+  left: 5%;
+  top: 118px;
+}
+body main .experiences .experience-container-left .experience-cards .experience-card3 {
+  top: 186px;
+  left: 40%;
+}
+body main .experiences .experience-container-left .experience-cards .experience-card3 img {
+  left: 92%;
+}
+body main .experiences .experience-container-left .experience-cards .experience-card4 {
+  left: 5%;
+  top: 254px;
 }
 body main .experiences .experience-container {
   padding: 18px;
@@ -231,7 +282,7 @@ body main .consultation {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 8px;
+  gap: 25px;
   color: white;
 }
 body main .consultation .consultation-container-left {
@@ -533,6 +584,10 @@ body footer .footer-container .footer-end p {
     width: 380px;
     height: 200px;
   }
+  body main .consultation {
+    flex-direction: row;
+    justify-content: space-between;
+  }
   body main .hero-parent-container .hero .heading {
     font-size: 25px;
   }
@@ -570,8 +625,27 @@ body footer .footer-container .footer-end p {
   body main .contact .contact-end textarea {
     width: 610px;
   }
-  body footer .footer-container {
-    justify-content: space-between;
+  body main .reputation {
+    margin-bottom: 85px;
+  }
+  body main .about {
+    height: 65vh;
+    margin: 45px;
+    width: 350px;
+    position: relative;
+    margin: auto;
+  }
+  body main .about .hero2 {
+    position: absolute;
+    left: -130px;
+    height: 350px;
+    width: 450px;
+  }
+  body main .about .about-container {
+    position: relative;
+    width: 245px;
+    right: -180px;
+    top: 45px;
   }
   body footer .footer-container .footer-container-top {
     display: flex;
@@ -580,11 +654,15 @@ body footer .footer-container .footer-end p {
   }
 }
 @media (min-width: 870px) {
+  body main .footer-container .footer-container-top {
+    justify-content: space-between;
+  }
   body main .experiences {
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 0px 25px 0px 25px;
+    gap: 92px;
   }
   body main .experiences .experience-image {
     height: 650px;
@@ -597,6 +675,7 @@ body footer .footer-container .footer-end p {
     flex-direction: column;
     align-items: start;
     gap: 24px;
+    width: 45%;
   }
   body main .experiences .experience-container p {
     text-align: start;
