@@ -73,6 +73,7 @@ body main .hero-parent-container .hero .hero-container {
   align-self: flex-end;
   width: fit-content;
   width: 100%;
+  margin-top: auto;
 }
 body main .hero-parent-container .hero .hero-container .hero-container-top {
   display: flex;
@@ -205,18 +206,25 @@ body main .experiences .experience-container-left {
 body main .experiences .experience-container-left .experience-cards {
   display: grid;
   justify-content: center;
+  align-items: center;
   gap: 15px;
   padding-top: 50px;
 }
 body main .experiences .experience-container-left .experience-cards .experience-card {
   box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5);
-  width: 100%;
+  width: fit-content;
   padding: 15px 15px;
   border-radius: 4px;
   display: flex;
   justify-content: center;
   align-items: flex-start;
   flex-direction: column;
+  gap: 8px;
+  width: 280px;
+}
+body main .experiences .experience-container-left .experience-cards .experience-card img {
+  height: 45px;
+  width: 45px;
 }
 body main .experiences .experience-container-left .experience-cards .experience-card .card-p1 {
   font-size: 25px;
@@ -817,10 +825,11 @@ body footer .footer-container .footer-end p {
     font-weight: 600;
   }
   body main .experiences {
-    height: 100vh;
+    height: 120vh;
     padding-top: 45px;
     align-items: flex-start;
-    justify-content: space-around;
+    justify-content: center;
+    gap: 250px;
   }
   body main .experiences .experience-container-left {
     padding: 45px 0px;
@@ -851,6 +860,8 @@ body footer .footer-container .footer-end p {
     position: relative;
     left: -25px;
     top: -5px;
+    height: 76px;
+    width: 76px;
   }
   body main .experiences .experience-container-left .experience-cards .experience-card .card-p1 {
     font-size: 72px;
@@ -867,7 +878,7 @@ body footer .footer-container .footer-end p {
     z-index: 1;
   }
   body main .experiences .experience-container-left .experience-cards .experience-card1 img {
-    left: 92%;
+    left: 95%;
   }
   body main .experiences .experience-container-left .experience-cards .experience-card1 {
     left: 70%;
@@ -876,8 +887,11 @@ body footer .footer-container .footer-end p {
     left: 5%;
     top: 186px;
   }
+  body main .experiences .experience-container-left .experience-cards .experience-card2 img {
+    left: -25%;
+  }
   body main .experiences .experience-container-left .experience-cards .experience-card3 img {
-    left: 92%;
+    left: 95%;
   }
   body main .experiences .experience-container-left .experience-cards .experience-card3 {
     left: 70%;
@@ -886,6 +900,9 @@ body footer .footer-container .footer-end p {
   body main .experiences .experience-container-left .experience-cards .experience-card4 {
     left: 5%;
     top: 463px;
+  }
+  body main .experiences .experience-container-left .experience-cards .experience-card4 img {
+    left: -25%;
   }
   body main .experiences .experience-container {
     align-self: center;
@@ -921,7 +938,7 @@ body footer .footer-container .footer-end p {
     font-weight: 400;
   }
   body main .consultation button {
-    height: 53px;
+    height: fit-content;
     font-size: 18px;
     font-weight: 600;
     padding: 16px 20px;
