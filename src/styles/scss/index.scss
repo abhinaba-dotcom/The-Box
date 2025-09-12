@@ -212,13 +212,12 @@ body {
         padding: 45px 0px;
         .experience-cards {
           display: grid;
-          // grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
           justify-content: center;
           align-items: center;
           gap: 15px;
           padding-top: 50px;
           .experience-card {
-            box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5);
+            box-shadow: 5px 5px 10px 2px rgba(17, 24, 39, 0.05);
             width: fit-content;
             padding: 15px 15px;
             border-radius: 4px;
@@ -315,8 +314,8 @@ body {
         }
         ul {
           display: flex;
-          flex-direction: column;
-          justify-content: center;
+          flex-direction: row;
+          justify-content: space-evenly;
           gap: 8px;
           li {
             list-style: none;
@@ -628,6 +627,12 @@ body {
         align-items: flex-start;
         padding: 8px 15px 8px 15px;
         gap: 12px;
+        .projects-top{
+          ul{
+            flex-direction: column;
+            justify-content: center;
+          }
+        }
         .projects-end {
           .cards {
             padding: 4px 10px 4px 10px;
@@ -919,7 +924,7 @@ body {
             margin: auto;
             .experience-card {
               position: absolute;
-              box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5);
+              box-shadow: 10px 10px 10px 2px rgba(17, 24, 39, 0.05);;
               padding: 0px 15px;
               display: flex;
               justify-content: center;
@@ -952,7 +957,7 @@ body {
               }
             }
             .experience-card1 {
-              z-index: 1;
+              z-index: 30;
               img {
                 left: 95%;
               }
@@ -961,11 +966,13 @@ body {
             .experience-card2 {
               left: 5%;
               top: 186px;
+              z-index: 25;
               img{
                 left: -25%;
               }
             }
             .experience-card3 {
+              z-index: 27;
               img {
                 left: 95%;
               }
@@ -973,6 +980,7 @@ body {
               top: 323px;
             }
             .experience-card4 {
+              z-index: 20;
               left: 5%;
               top: 463px;
               img{
