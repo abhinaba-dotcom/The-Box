@@ -15,7 +15,8 @@ body {
   font-family: $base-font;
   background-color: white;
   nav {
-    padding: 5px 25px 5px 25px;
+    height: 80px;
+    padding: 1px 25px 5px 25px;
     background-color: $primary-color;
     display: flex;
     justify-content: space-between;
@@ -44,7 +45,7 @@ body {
     }
     .left {
       @include flex-center();
-      gap: 10px;
+      gap: 15px;
     }
   }
 
@@ -54,9 +55,9 @@ body {
       flex-direction: column;
       .hero {
         background-image: url("../../../src/assets/images/hero-bg.jpg");
-        background-repeat: no-repeat; /* Prevent the image from repeating */
+        background-repeat: no-repeat;
         background-size: cover;
-        height: fit-content; /* Set a height for the div to be visible */
+        height: 646px;
         width: 100%;
         display: flex;
         flex-direction: column;
@@ -79,16 +80,21 @@ body {
           align-self: flex-end;
           width: fit-content;
           width: 100%;
-          h5,
-          h4 {
-            text-align: center;
-            padding: 6px 12px 6px 12px;
+          .hero-container-top {
+            display: flex;
+            flex-direction: column;
+            h5,
+            h4 {
+              text-align: center;
+              padding: 6px 12px 6px 12px;
+            }
           }
+
           .hero-container-buttonbox {
             display: flex;
             flex-direction: row;
             justify-content: space-between;
-            gap: 4px;
+            gap: 1px;
             button {
               background-color: #292e3d;
               color: white;
@@ -110,10 +116,9 @@ body {
       }
       .cards {
         margin-top: 20px;
-        display: flex;
+        @include flex-center();
         flex-direction: column;
-        align-items: center;
-        justify-content: center;
+
         gap: 8px;
         .card {
           display: flex;
@@ -202,39 +207,22 @@ body {
       }
     }
     .experiences {
-      // .experience-image {
-      //   margin: 28px 18px 28px 18px;
-      //   background-image: url("../../../src/assets/images/experience.png");
-      //   background-repeat: no-repeat; /* Prevent the image from repeating */
-      //   background-size: contain;
-      //   background-position: center;
-      //   height: 200px;
-      //   border-radius: 2px;
-      // }
       .experience-container-left {
         padding: 45px 0px;
         .experience-cards {
-          position: relative;
-          height: 50vh;
-          width: 320px;
+          display: grid;
+          justify-content: center;
+          gap: 15px;
           padding-top: 50px;
-          margin: auto;
           .experience-card {
-            position: absolute;
             box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5);
-            width: fit-content;
-            padding: 0px 15px;
+            width: 100%;
+            padding: 15px 15px;
             border-radius: 4px;
             display: flex;
             justify-content: center;
             align-items: flex-start;
             flex-direction: column;
-            height: 80px;
-            img {
-              position: relative;
-              left: -25px;
-              top: -5px;
-            }
             .card-p1 {
               font-size: 25px;
             }
@@ -242,28 +230,6 @@ body {
               color: #667299;
               margin-bottom: 45px;
             }
-          }
-          .experience-card1 {
-            left: 40%;
-            z-index: 1;
-            img {
-              left: 92%;
-            }
-          }
-          .experience-card2 {
-            left: 5%;
-            top: 118px;
-          }
-          .experience-card3 {
-            top: 186px;
-            left: 40%;
-            img {
-              left: 92%;
-            }
-          }
-          .experience-card4 {
-            left: 5%;
-            top: 254px;
           }
         }
       }
@@ -305,8 +271,8 @@ body {
       .consultation-container-left {
         display: flex;
         flex-direction: column;
-        align-items: center;
-        gap: 25px;
+        align-items: flex-start;
+        gap: 5px;
         p {
           margin-top: 8px;
           font-size: 8px;
@@ -330,11 +296,9 @@ body {
       gap: 12px;
       justify-content: center;
       .projects-top {
-        display: flex;
+        @include flex-center();
         flex-direction: column;
-        justify-content: center;
         gap: 24px;
-        align-items: center;
 
         h2 {
           font-size: 30px;
@@ -779,7 +743,8 @@ body {
   body {
     header {
       nav {
-        padding: 15px;
+        height: 80px;
+        padding: 16px 112px 18px 112px;
         .left {
           img {
             height: 45px;
@@ -787,8 +752,13 @@ body {
         }
         .right {
           ul {
+            padding-top: 8px;
+            padding-bottom: 4px;
             li {
               font-size: 15px;
+            }
+            .contact-us-list {
+              color: #f9995d;
             }
           }
         }
@@ -797,21 +767,296 @@ body {
     main {
       .hero-parent-container {
         .hero {
+          padding-left: 112px;
+          padding-right: 112px;
           .heading {
-            padding-left: 75px;
+            padding-left: 0px;
+            padding-top: 220px;
+            font-weight: 600;
+            font-size: 30px;
+            width: 450px;
+          }
+          .hero-container {
+            margin-top: auto;
+            width: 416px;
+            height: 190px;
+            justify-content: space-between;
+            .hero-container-top {
+              padding: 20px 52px 20px 52px;
+              gap: 20px;
+
+              h5 {
+                font-weight: bold;
+                font-size: 20px;
+                padding: 0px;
+              }
+              h4 {
+                font-size: 24px;
+                padding: 0px;
+                font-weight: normal;
+              }
+            }
+            .hero-container-buttonbox {
+              background-color: white;
+            }
           }
         }
       }
       .reputation {
+        height: 433px;
+        padding-top: 60px;
+        padding-bottom: 60px;
+
+        h2 {
+          font-size: 36px;
+          font-weight: 700;
+          text-shadow: 2px 2px 4px #000000;
+          margin-bottom: 50px;
+        }
         .cards {
+          gap: 66px;
           .card {
+            padding: 20px 20px 40px 20px;
+            align-items: flex-start;
+            width: 292px;
+            height: 197px;
+            gap: 18px;
             h3 {
               font-size: 20px;
+              text-align: unset;
+              font-weight: bold;
             }
             p {
-              font-size: 12px;
+              font-size: 16px;
+              text-align: unset;
+              font-weight: 400;
+              color: rgba(133, 142, 173, 1);
             }
           }
+        }
+      }
+      .about {
+        height: 945px;
+        margin: auto;
+        width: 902px;
+        .hero2 {
+          height: 669px;
+          width: 902px;
+        }
+        .about-container {
+          height: 523px;
+          width: 488px;
+          padding: 50px 40px;
+          gap: 37px;
+          border-radius: 2px;
+          top: 75px;
+          left: 350px;
+          h3 {
+            font-size: 36px;
+            font-weight: 700;
+          }
+          p {
+            font-size: 20px;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 1);
+          }
+          button {
+            margin-top: 37px;
+            padding: 16px 20px;
+            font-size: 18px;
+            font-weight: 600;
+            color: rgba(41, 71, 169, 1);
+            border-radius: 6px;
+            border: none;
+            outline: none;
+          }
+        }
+      }
+      .services {
+        height: fit-content;
+        padding: 44px 216px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        h2 {
+          font-size: 36px;
+          font-weight: 700;
+        }
+        .cards {
+          gap: 98px;
+          .card {
+            padding: 20px;
+            gap: 20px;
+            border-radius: 4px;
+            font-size: 20px;
+            font-weight: 600;
+          }
+        }
+      }
+      .experiences {
+        height: 100vh;
+        padding-top: 45px;
+        align-items: flex-start;
+        justify-content: space-around;
+
+        .experience-container-left {
+          padding: 45px 0px;
+          .experience-cards {
+            position: relative;
+            height: 50vh;
+            width: 320px;
+            padding-top: 50px;
+            margin: auto;
+            .experience-card {
+              position: absolute;
+              box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5);
+              padding: 0px 15px;
+              display: flex;
+              justify-content: center;
+              align-items: flex-start;
+              flex-direction: column;
+
+              background-color: white;
+              width: 280px;
+              height: 155px;
+              border-radius: 1px;
+              padding: 30px;
+              gap: 2px;
+              img {
+                position: relative;
+                left: -25px;
+                top: -5px;
+              }
+              .card-p1 {
+                font-size: 72px;
+                font-weight: 600;
+              }
+              .card-p2 {
+                color: #667299;
+                margin-bottom: 45px;
+                font-size: 24px;
+                font-weight: 400;
+                padding-bottom: 30px;
+              }
+            }
+            .experience-card1 {
+              z-index: 1;
+              img {
+                left: 92%;
+              }
+              left: 70%;
+            }
+            .experience-card2 {
+              left: 5%;
+              top: 186px;
+            }
+            .experience-card3 {
+              img {
+                left: 92%;
+              }
+              left: 70%;
+              top: 323px;
+            }
+            .experience-card4 {
+              left: 5%;
+              top: 463px;
+            }
+          }
+        }
+        .experience-container {
+          align-self: center;
+          h2 {
+            font-size: 60px;
+            font-weight: 700;
+          }
+          p {
+            font-size: 20px;
+            font-weight: 400;
+          }
+          button {
+            font-size: 18px;
+            padding: 16px 20px;
+            border-radius: 2px;
+          }
+        }
+      }
+      .consultation {
+        height: 300px;
+        padding: 100px 112px;
+        align-items: center;
+        .consultation-container-left {
+          display: flex;
+          align-items: flex-start;
+          h3 {
+            font-size: 36px;
+            font-weight: 700;
+          }
+          p {
+            font-size: 24px;
+            font-weight: 400;
+          }
+        }
+        button {
+          height: 53px;
+          font-size: 18px;
+          font-weight: 600;
+          padding: 16px 20px;
+        }
+      }
+      .projects {
+        padding: 88px 112px;
+        .projects-top {
+          h2 {
+            font-size: 36px;
+            font-weight: 700;
+          }
+          ul {
+            li {
+              font-size: 24px;
+              font-weight: 700;
+            }
+          }
+        }
+        .projects-end {
+          .cards {
+            gap: 32px;
+            .card {
+              border-radius: 2px;
+              height: 331px;
+              width: 300px;
+            }
+          }
+          .projects-end-buttonbox {
+            button {
+              padding: 4px 20px;
+              height: 64px;
+              width: 300px;
+            }
+          }
+        }
+      }
+      .contact {
+        padding: 80px;
+        .contact-top {
+          margin-bottom: 15px;
+          h3 {
+            font-size: 36px;
+            font-weight: 700;
+          }
+          p {
+            font-size: 20px;
+            font-weight: 400;
+            color: rgba(41, 46, 61, 1);
+          }
+        }
+        button {
+          margin-top: 10px;
+          padding: 16px 20px;
+          border-radius: 2px;
+          font-size: 18px;
+          font-weight: 600;
+          height: 53px;
+          width: 271px;
         }
       }
     }

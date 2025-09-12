@@ -3,16 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Box</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>TheBox-Home</title>
   </head>
   <body>
     <header>
       <nav>
         <div class="left">
-          <img height="25px" src="./src/assets/images/logo.svg" alt="logo" />
           <img
-            height="25px"
-            width="60px"
+            height="47.5px"
+            width="38px"
+            src="./src/assets/images/logo.svg"
+            alt="logo"
+          />
+          <img
+            height="35px"
+            width="111px"
             src="./src/assets/images/name.svg"
             alt=""
           />
@@ -30,7 +41,7 @@
             <li>About Us</li>
             <li>Projects</li>
             <li>Services</li>
-            <li>Contact Us</li>
+            <li class="contact-us-list">Contact Us</li>
           </ul>
         </div>
       </nav>
@@ -39,11 +50,13 @@
       <div class="hero-parent-container">
         <div class="hero">
           <div class="heading">
-            <h2>Building things is our mission.</h2>
+            <h1>Building things is our mission.</h1>
           </div>
           <div class="hero-container">
-            <h5>Feature Projects</h5>
-            <h4>The National University of Architecture</h4>
+            <div class="hero-container-top">
+              <h5>Feature Projects</h5>
+              <h4>The National University of Architecture</h4>
+            </div>
             <div class="hero-container-buttonbox">
               <button>&larr; Back</button>
               <button>Next &rarr;</button>
@@ -56,7 +69,7 @@
         <div class="cards">
           <div class="card">
             <img
-              width="30px"
+              width="40px" height="40px"
               src="./src/assets/images/headphone-icon.svg"
               alt=""
             />
@@ -65,7 +78,7 @@
           </div>
           <div class="card">
             <img
-              width="30px"
+              width="40px" height="40px"
               src="./src/assets/images/headphone-icon.svg"
               alt=""
             />
@@ -74,7 +87,7 @@
           </div>
           <div class="card">
             <img
-              width="30px"
+              width="40px" height="40px"
               src="./src/assets/images/headphone-icon.svg"
               alt=""
             />
@@ -90,7 +103,7 @@
           <p>
             For more than 30 years we have been delivering world-class
             construction and we’ve built many lasting relationships along the
-            way. We’ve matured into an industry leader and trusted resource for
+            way. <br><br> We’ve matured into an industry leader and trusted resource for
             those seeking quality, innovation and reliability when building in
             the U.S.
           </p>
@@ -162,7 +175,7 @@
           <div class="experience-cards">
             <div class="experience-card experience-card1">
               <img
-                height="45px"
+                height="79px" width="79px"
                 src="./src/assets/images/exp-icon1.svg"
                 alt=""
               />
@@ -171,7 +184,7 @@
             </div>
             <div class="experience-card experience-card2">
               <img
-                height="45px"
+                height="79px" width="79px"
                 src="./src/assets/images/exp-icon1.svg"
                 alt=""
               />
@@ -180,7 +193,7 @@
             </div>
             <div class="experience-card experience-card3">
               <img
-                height="45px"
+                height="79px" width="79px"
                 src="./src/assets/images/exp-icon1.svg"
                 alt=""
               />
@@ -189,7 +202,7 @@
             </div>
             <div class="experience-card experience-card4">
               <img
-                height="45px"
+                height="79px" width="79px"
                 src="./src/assets/images/exp-icon1.svg"
                 alt=""
               />
@@ -208,12 +221,9 @@
         </div>
       </div>
       <div class="consultation">
-        <div class="consulation-container-left">
+        <div class="consultation-container-left">
           <h3>Free consultation with exceptional quality</h3>
-          <p>
-            Just one call away: 
-            +84 1102 2703
-          </p>
+          <p>Just one call away: +84 1102 2703</p>
         </div>
         <button>Get your consultation</button>
       </div>
@@ -289,12 +299,12 @@
           </p>
         </div>
         <div class="contact-middle1">
-          <input type="text" placeholder="Your name*" />
-          <input type="email" placeholder="Your email*" />
+          <input id="name" type="text" placeholder="Your name*" />
+          <input id="email" type="email" placeholder="Your email*" />
         </div>
         <div class="contact-middle2">
-          <input type="text" placeholder="Reason for contacting*" />
-          <input type="email" placeholder="Phone*" />
+          <input id="reason" type="text" placeholder="Reason for contacting*" />
+          <input id="phone" type="email" placeholder="Phone*" />
         </div>
         <div class="contact-end">
           <textarea name="" id="" placeholder="Message" rows="5"></textarea>
