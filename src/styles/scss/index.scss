@@ -1,25 +1,16 @@
-$primary-color: #001aff2b;
-$base-font: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
-  "Lucida Sans", Arial, sans-serif;
-@mixin flex-center {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
+@use "./mixins/mixin" as m;
+@use "./variables/variable" as v;
 * {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+  @include m.universal-base-css();
 }
 body {
-  font-family: $base-font;
+  font-family: v.$base-font;
   background-color: white;
   nav {
     height: 80px;
     padding: 1px 25px 5px 25px;
-    background-color: $primary-color;
-    display: flex;
-    justify-content: space-between;
+    background-color: v.$primary-color;
+    @include m.flex-space-between();
     align-items: center;
     .right {
       ul {
@@ -44,7 +35,7 @@ body {
       }
     }
     .left {
-      @include flex-center();
+      @include m.flex-center();
       gap: 15px;
     }
   }
@@ -92,9 +83,8 @@ body {
           }
 
           .hero-container-buttonbox {
-            display: flex;
+            @include m.flex-space-between();
             flex-direction: row;
-            justify-content: space-between;
             gap: 1px;
             button {
               background-color: #292e3d;
@@ -117,7 +107,7 @@ body {
       }
       .cards {
         margin-top: 20px;
-        @include flex-center();
+        @include m.flex-center();
         flex-direction: column;
 
         gap: 8px;
@@ -195,7 +185,7 @@ body {
           padding: 15px 0px 15px 0px;
           height: 200px;
           background-color: white;
-          @include flex-center();
+          @include m.flex-center();
           flex-direction: column;
           gap: 12px;
         }
@@ -227,7 +217,7 @@ body {
             flex-direction: column;
             gap: 8px;
             width: 280px;
-            img{
+            img {
               height: 45px;
               width: 45px;
             }
@@ -304,7 +294,7 @@ body {
       gap: 12px;
       justify-content: center;
       .projects-top {
-        @include flex-center();
+        @include m.flex-center();
         flex-direction: column;
         gap: 24px;
 
@@ -352,9 +342,8 @@ body {
         }
         .projects-end-buttonbox {
           margin: 12px 10px 12px 10px;
-          display: flex;
+          @include m.flex-space-between();
           flex-direction: column;
-          justify-content: space-between;
           gap: 12px;
           button {
             background-color: #292e3d;
@@ -370,16 +359,12 @@ body {
     .contact {
       background-color: #f6f8f7;
       padding: 25px 15px 25px 15px;
-      display: flex;
-      justify-content: center;
+      @include m.flex-center();
       flex-direction: column;
-      align-items: center;
       gap: 12px;
       .contact-top {
-        display: flex;
+        @include m.flex-center();
         flex-direction: column;
-        justify-content: center;
-        align-items: center;
         gap: 8px;
         p {
           color: #292e3d;
@@ -389,12 +374,10 @@ body {
       }
       .contact-middle1,
       .contact-middle2 {
-        display: flex;
+        @include m.flex-center();
         flex-direction: column;
-        justify-content: center;
         width: 100%;
         gap: 8px;
-        align-items: center;
         input {
           background-color: white;
           padding: 10px 12px 10px 12px;
@@ -406,10 +389,8 @@ body {
         }
       }
       .contact-end {
-        display: flex;
+        @include m.flex-center();
         flex-direction: column;
-        justify-content: center;
-        align-items: center;
         width: 100%;
         gap: 8px;
         textarea {
@@ -440,10 +421,8 @@ body {
     .footer-container {
       background-color: white;
       padding: 25px 0px 0px 0px;
-      display: flex;
-      justify-content: center;
+      @include m.flex-center();
       flex-direction: column;
-      align-items: center;
       gap: 12px;
       .footer-container-left {
         display: flex;
@@ -537,10 +516,8 @@ body {
         .cards {
           flex-direction: row;
           .card {
-            display: flex;
+            @include m.flex-center();
             flex-direction: column;
-            justify-content: center;
-            align-items: center;
             width: 380px;
             height: 200px;
             p {
@@ -558,9 +535,8 @@ body {
 
     nav {
       padding: 5px 25px 5px 25px;
-      background-color: $primary-color;
-      display: flex;
-      justify-content: space-between;
+      background-color: v.$primary-color;
+      @include m.flex-space-between();
       align-items: center;
       gap: 25px;
       .right {
@@ -593,10 +569,8 @@ body {
       .reputation {
         .cards {
           .card {
-            display: flex;
+            @include m.flex-center();
             flex-direction: column;
-            justify-content: center;
-            align-items: center;
             width: 380px;
             height: 200px;
           }
@@ -627,8 +601,8 @@ body {
         align-items: flex-start;
         padding: 8px 15px 8px 15px;
         gap: 12px;
-        .projects-top{
-          ul{
+        .projects-top {
+          ul {
             flex-direction: column;
             justify-content: center;
           }
@@ -689,8 +663,7 @@ body {
     footer {
       .footer-container {
         .footer-container-top {
-          display: flex;
-          justify-content: space-between;
+          @include m.flex-space-between();
           flex-direction: row;
         }
       }
@@ -701,9 +674,7 @@ body {
   body {
     main {
       .experiences {
-        display: flex;
-        justify-content: center;
-        align-items: center;
+        @include m.flex-center();
         padding: 0px 25px 0px 25px;
         gap: 92px;
         .experience-image {
@@ -924,7 +895,7 @@ body {
             margin: auto;
             .experience-card {
               position: absolute;
-              box-shadow: 10px 10px 10px 2px rgba(17, 24, 39, 0.05);;
+              box-shadow: 10px 10px 10px 2px rgba(17, 24, 39, 0.05);
               padding: 0px 15px;
               display: flex;
               justify-content: center;
@@ -967,7 +938,7 @@ body {
               left: 5%;
               top: 186px;
               z-index: 25;
-              img{
+              img {
                 left: -25%;
               }
             }
@@ -983,7 +954,7 @@ body {
               z-index: 20;
               left: 5%;
               top: 463px;
-              img{
+              img {
                 left: -25%;
               }
             }
@@ -1083,6 +1054,19 @@ body {
           font-weight: 600;
           height: 53px;
           width: 271px;
+        }
+      }
+    }
+    footer {
+      .footer-container {
+        .footer-end {
+          padding-top: 26px;
+          padding-bottom: 26px;
+          padding-left: 112px;
+          p {
+            font-size: 16px;
+            font-weight: 400;
+          }
         }
       }
     }

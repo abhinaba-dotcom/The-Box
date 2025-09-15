@@ -86,8 +86,8 @@ body main .hero-parent-container .hero .hero-container .hero-container-top h4 {
 }
 body main .hero-parent-container .hero .hero-container .hero-container-buttonbox {
   display: flex;
-  flex-direction: row;
   justify-content: space-between;
+  flex-direction: row;
   gap: 1px;
 }
 body main .hero-parent-container .hero .hero-container .hero-container-buttonbox button {
@@ -347,8 +347,8 @@ body main .projects .projects-end .cards .card .card-end p {
 body main .projects .projects-end .projects-end-buttonbox {
   margin: 12px 10px 12px 10px;
   display: flex;
-  flex-direction: column;
   justify-content: space-between;
+  flex-direction: column;
   gap: 12px;
 }
 body main .projects .projects-end .projects-end-buttonbox button {
@@ -364,15 +364,15 @@ body main .contact {
   padding: 25px 15px 25px 15px;
   display: flex;
   justify-content: center;
-  flex-direction: column;
   align-items: center;
+  flex-direction: column;
   gap: 12px;
 }
 body main .contact .contact-top {
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
+  flex-direction: column;
   gap: 8px;
 }
 body main .contact .contact-top p {
@@ -383,11 +383,11 @@ body main .contact .contact-top p {
 body main .contact .contact-middle1,
 body main .contact .contact-middle2 {
   display: flex;
-  flex-direction: column;
   justify-content: center;
+  align-items: center;
+  flex-direction: column;
   width: 100%;
   gap: 8px;
-  align-items: center;
 }
 body main .contact .contact-middle1 input,
 body main .contact .contact-middle2 input {
@@ -401,9 +401,9 @@ body main .contact .contact-middle2 input {
 }
 body main .contact .contact-end {
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
+  flex-direction: column;
   width: 100%;
   gap: 8px;
 }
@@ -433,8 +433,8 @@ body footer .footer-container {
   padding: 25px 0px 0px 0px;
   display: flex;
   justify-content: center;
-  flex-direction: column;
   align-items: center;
+  flex-direction: column;
   gap: 12px;
 }
 body footer .footer-container .footer-container-left {
@@ -518,9 +518,9 @@ body footer .footer-container .footer-end p {
   }
   body main .reputation .cards .card {
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
+    flex-direction: column;
     width: 380px;
     height: 200px;
   }
@@ -561,9 +561,9 @@ body footer .footer-container .footer-end p {
 @media (min-width: 645px) {
   body main .reputation .cards .card {
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
+    flex-direction: column;
     width: 380px;
     height: 200px;
   }
@@ -999,6 +999,15 @@ body footer .footer-container .footer-end p {
     font-weight: 600;
     height: 53px;
     width: 271px;
+  }
+  body footer .footer-container .footer-end {
+    padding-top: 26px;
+    padding-bottom: 26px;
+    padding-left: 112px;
+  }
+  body footer .footer-container .footer-end p {
+    font-size: 16px;
+    font-weight: 400;
   }
 }
 
